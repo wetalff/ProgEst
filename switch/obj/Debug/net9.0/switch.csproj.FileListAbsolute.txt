@@ -1,0 +1,14 @@
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\bin\Debug\net9.0\switch.exe
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\bin\Debug\net9.0\switch.deps.json
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\bin\Debug\net9.0\switch.runtimeconfig.json
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\bin\Debug\net9.0\switch.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\bin\Debug\net9.0\switch.pdb
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\switch.AssemblyInfoInputs.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\switch.AssemblyInfo.cs
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\switch.csproj.CoreCompileInputs.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\switch.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\refint\switch.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\switch.pdb
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\switch.genruntimeconfig.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\switch\obj\Debug\net9.0\ref\switch.dll

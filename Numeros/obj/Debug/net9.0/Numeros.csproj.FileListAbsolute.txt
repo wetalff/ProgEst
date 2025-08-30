@@ -1,0 +1,14 @@
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\bin\Debug\net9.0\Numeros.exe
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\bin\Debug\net9.0\Numeros.deps.json
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\bin\Debug\net9.0\Numeros.runtimeconfig.json
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\bin\Debug\net9.0\Numeros.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\bin\Debug\net9.0\Numeros.pdb
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\Numeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\Numeros.AssemblyInfoInputs.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\Numeros.AssemblyInfo.cs
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\Numeros.csproj.CoreCompileInputs.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\Numeros.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\refint\Numeros.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\Numeros.pdb
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\Numeros.genruntimeconfig.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\Numeros\obj\Debug\net9.0\ref\Numeros.dll

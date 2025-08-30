@@ -1,0 +1,14 @@
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\bin\Debug\net9.0\Baldes.exe
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\bin\Debug\net9.0\Baldes.deps.json
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\bin\Debug\net9.0\Baldes.runtimeconfig.json
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\bin\Debug\net9.0\Baldes.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\bin\Debug\net9.0\Baldes.pdb
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\Baldes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\Baldes.AssemblyInfoInputs.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\Baldes.AssemblyInfo.cs
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\Baldes.csproj.CoreCompileInputs.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\Baldes.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\refint\Baldes.dll
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\Baldes.pdb
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\Baldes.genruntimeconfig.cache
+C:\Users\alfre_kjp2af5\Desktop\c#\Baldes\obj\Debug\net9.0\ref\Baldes.dll
